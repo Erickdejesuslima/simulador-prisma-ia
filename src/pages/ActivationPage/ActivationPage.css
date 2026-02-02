@@ -1,0 +1,91 @@
+.activation-page {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  animation: fadeIn 0.4s ease-out;
+  padding-bottom: 140px;
+  background: #181e27;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px 0 rgba(2, 6, 23, 0.25);
+  color: #fff;
+}
+
+.activation-header {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.activation-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.activation-subtitle {
+  color: #b5eaff;
+  font-size: 14px;
+}
+
+.steps-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #3ec1e9;
+  margin-bottom: 12px;
+}
+
+.step-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.step-number {
+  font-weight: 700;
+  color: #00c689;
+}
+
+.step-text {
+  color: #3ec1e9;
+}
+
+.error-message {
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #FEF2F2;
+  color: #B91C1C;
+  font-size: 12px;
+  border-radius: 8px;
+  border: 1px solid #FECACA;
+  text-align: center;
+}
+
+.activation-card {
+  border: 1.5px solid #232b36;
+  background: #232b36;
+  border-radius: 14px;
+  margin-bottom: 18px;
+}
+
+.code-input {
+  background: #232b36;
+  color: #fff;
+  border: 1.5px solid #232b36;
+  border-radius: 8px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 14px 0;
+  margin-bottom: 18px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.code-input:focus {
+  border: 1.5px solid #00c689;
+}

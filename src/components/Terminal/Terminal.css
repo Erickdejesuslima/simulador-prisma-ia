@@ -1,0 +1,77 @@
+.terminal {
+  background: #020617;
+  border-radius: 12px;
+  height: 130px;
+  padding: 16px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+  color: #E2E8F0;
+  border: 1px solid #334155;
+  flex-shrink: 0;
+}
+
+.terminal::-webkit-scrollbar {
+  width: 4px;
+}
+
+.terminal::-webkit-scrollbar-track {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+.terminal::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 4px;
+}
+
+.log-entry {
+  margin-bottom: 6px;
+  display: flex;
+  gap: 8px;
+  animation: slideIn 0.2s forwards;
+  opacity: 0;
+  animation-fill-mode: forwards;
+}
+
+.log-entry:nth-child(1) { animation-delay: 0s; }
+.log-entry:nth-child(2) { animation-delay: 0.05s; }
+.log-entry:nth-child(3) { animation-delay: 0.1s; }
+.log-entry:nth-child(4) { animation-delay: 0.15s; }
+.log-entry:nth-child(5) { animation-delay: 0.2s; }
+
+.log-time {
+  color: #64748B;
+  flex-shrink: 0;
+}
+
+.log-entry .text-success {
+  color: #00C689;
+}
+
+.log-entry .text-danger {
+  color: #EF4444;
+}
+
+.log-entry .text-warning {
+  color: #F59E0B;
+}
+
+.log-entry .text-muted {
+  color: #94A3B8;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

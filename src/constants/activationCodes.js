@@ -1,0 +1,7 @@
+export const VALID_CODES = {
+  'PRISMA-START': 100,
+  'ALFA-TOKEN': 500,
+  'INST-KEY': 1000,
+  '4SWJ-VKWC-QHXC': 200,
+  'START': 500,
+};

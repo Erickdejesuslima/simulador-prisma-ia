@@ -1,0 +1,115 @@
+.login-page {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  animation: fadeIn 0.4s ease-out;
+  padding-bottom: 140px;
+  background: #181e27;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px 0 rgba(2, 6, 23, 0.25);
+}
+
+.login-hero {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 20px;
+}
+
+.login-logo {
+  height: 56px;
+  width: auto;
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+
+.login-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #3ec1e9;
+  letter-spacing: 1px;
+}
+
+.login-subtitle {
+  font-size: 13px;
+  color: #3ec1e9;
+}
+
+.auth-tabs {
+  display: flex;
+  background: #232b36;
+  padding: 4px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 10px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #3ec1e9;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.auth-tab.active {
+  background: #232b36;
+  color: #00c689;
+  box-shadow: 0 2px 5px rgba(0, 198, 137, 0.08);
+}
+
+.auth-form {
+  margin-bottom: 20px;
+}
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 56px;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #3ec1e9;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: auto;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+
+.security-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(62, 193, 233, 0.08);
+  color: #3ec1e9;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
